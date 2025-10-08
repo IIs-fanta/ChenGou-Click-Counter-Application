@@ -4,6 +4,7 @@
 This is a versatile click counter application built with Python and PyQt5, designed to help users track clicks efficiently with customizable hotkeys and various advanced features.
 
 ## Core Features
+<img width="427" height="456" alt="截图20251008171006349" src="https://github.com/user-attachments/assets/6b13b3d5-5d7e-428c-be35-5b3097ecf1a4" />
 
 ### 1. Customizable Hotkeys
 - Support for both keyboard keys and mouse buttons
@@ -14,6 +15,7 @@ This is a versatile click counter application built with Python and PyQt5, desig
 - Customizable increment values (supports decimals)
 - Multiple counting modes
 - Independent tracking for different actions
+<img width="342" height="406" alt="截图20251008171047804" src="https://github.com/user-attachments/assets/ee3e9b15-4e58-4cf9-a21e-a751243ffd3d" />
 
 ### 3. Count Display
 - Large, clear counter display
