@@ -5,11 +5,13 @@
 一个功能强大、灵活实用的点击计数器程序，支持任意键盘按键和鼠标按钮作为触发键，并提供丰富的计数规则与数据分析功能。
 
 ## 核心功能
+<img width="427" height="456" alt="截图20251008171006349" src="https://github.com/user-attachments/assets/f3f1e9df-8abe-4a29-b487-6012014f44b3" />
 
 ### 按键绑定
 - 支持绑定任意键盘按键（如空格键、F键、数字键等）
 - 支持绑定鼠标按钮（左键、中键、右键、侧键）
 - 实时显示当前已绑定的按键名称
+<img width="342" height="406" alt="截图20251008171047804" src="https://github.com/user-attachments/assets/44d2d093-95dd-429d-8441-8dfe2c8d223d" />
 
 ### 计数规则设置
 - **增量值 (Increment Value)**：允许设置每次点击增加的值，可以是正数、负数或小数
